@@ -1,0 +1,62 @@
+/* Card styling */
+.card-shadow {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4), 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.card-glow-green {
+  box-shadow: 0 0 12px rgba(16, 185, 129, 0.4), 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.card-glow-gold {
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.4), 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.card-glow-red {
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.4), 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* Suit colors */
+.suit-spades { color: #1a1a2e; }
+.suit-hearts { color: #dc2626; }
+.suit-diamonds { color: #2563eb; }
+.suit-clubs { color: #15803d; }
+
+/* Card animation */
+@keyframes cardSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.card-enter {
+  animation: cardSlideIn 0.2s ease-out;
+}
+
+/* Results fade in */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 0.25s ease-out;
+}
+
+/* Equity bar animation */
+@keyframes growWidth {
+  from { width: 0%; }
+}
+
+.equity-bar-animate {
+  animation: growWidth 0.5s ease-out;
+}
+
+/* Felt texture */
+.felt-bg {
+  background: radial-gradient(ellipse at center, #1a3a2a 0%, #0f2218 70%, #0B0E11 100%);
+}
